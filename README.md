@@ -16,7 +16,7 @@ I love turning ideas into digital projects through design, code and creativity.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=figma,photoshop,illustrator,html,css,js,ts,react,nodejs,postgres,git,github&theme=dark" alt="Tools and technologies" />
+<img src="https://skillicons.dev/icons?i=figma,html,css,js,ts,react,nodejs,mysql,git,github&theme=dark" alt="Tools and technologies" />
 
 </div>
 
